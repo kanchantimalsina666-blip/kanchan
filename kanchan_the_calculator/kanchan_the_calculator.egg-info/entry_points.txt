@@ -1,0 +1,2 @@
+[console_scripts]
+kanchan_calc = kanchan_the_calculator.cli:main

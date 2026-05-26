@@ -1,0 +1,11 @@
+README.md
+pyproject.toml
+kanchan_the_calculator.egg-info/PKG-INFO
+kanchan_the_calculator.egg-info/SOURCES.txt
+kanchan_the_calculator.egg-info/dependency_links.txt
+kanchan_the_calculator.egg-info/entry_points.txt
+kanchan_the_calculator.egg-info/top_level.txt
+kanchan_the_calculator/kanchan_the_calculator/__init__.py
+kanchan_the_calculator/kanchan_the_calculator/calculator.py
+kanchan_the_calculator/kanchan_the_calculator/cli.py
+kanchan_the_calculator/tests/test.py
